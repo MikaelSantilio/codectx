@@ -1,0 +1,10 @@
+# binários
+/codectx
+/main
+*.test
+*.out
+
+# configurações locais
+.env
+CLAUDE.local.md
+.claude/settings.local.json
